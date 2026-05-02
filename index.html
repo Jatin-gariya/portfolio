@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jatin Gariya | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Jatin Gariya, Computer Science and Cyber Security student."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">Jatin Gariya</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#academic-portfolio">Learnings</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero-grid reveal">
+        <div class="hero-left">
+          <p class="tag">Computer Science & Cyber Security Student</p>
+          <h1>Jatin Gariya</h1>
+          <p class="hero-text">
+            I am Jatin Gariya, a B.Tech student focused on Cyber Security, software development,
+            and real-world problem solving through clean and practical technology.
+          </p>
+          <div class="hero-pills">
+            <span>Cyber Security</span>
+            <span>Web Development</span>
+            <span>Problem Solving</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="./JATIN%20(1).pdf" target="_blank" rel="noopener">Download Resume</a>
+          </div>
+        </div>
+        <aside class="hero-card reveal">
+          <h3>Quick Info</h3>
+          <ul>
+            <li><strong>Location:</strong> Dehradun, Uttarakhand</li>
+            <li><strong>Degree:</strong> B.Tech CSE (Cyber Security Hons)</li>
+            <li><strong>CGPA:</strong> 7.30</li>
+            <li><strong>Program:</strong> 2023 - 2027</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container card reveal">
+        <h2>About Me</h2>
+        <p>
+          Passionate Computer Science student with a strong interest in software engineering and cyber
+          security. I enjoy combining technical skills with creativity to build innovative projects that
+          solve practical problems and improve user experience.
+        </p>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container reveal">
+        <h2>Education</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Graphic Era Hill University</h3>
+            <p>B.Tech in Computer Science and Engineering (Cyber Security Hons)</p>
+            <span>Dehradun, Uttarakhand | 2023 - 2027</span>
+          </article>
+          <article class="timeline-item">
+            <h3>Baluni Public School</h3>
+            <p>Senior Secondary (CBSE)</p>
+            <span>Dehradun, Uttarakhand | 2022</span>
+          </article>
+          <article class="timeline-item">
+            <h3>Doon International School</h3>
+            <p>Secondary (CBSE)</p>
+            <span>Dehradun, Uttarakhand | 2020</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container reveal">
+        <h2>Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>CPU Scheduling Algorithm Simulator</h3>
+            <p class="meta">JavaScript, TypeScript, Markdown | Nov 2025</p>
+            <p>
+              Built a simulator to demonstrate CPU scheduling techniques in operating systems and
+              visualize how algorithms optimize process handling and CPU utilization.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Online Examination System</h3>
+            <p class="meta">Python, Scikit-Learn, Pandas, NumPy, CSV | Dec 2025</p>
+            <p>
+              Developed a platform handling 5,000+ student accounts and 10,000+ responses, with
+              efficient data analysis for exam result evaluation.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Captcha Verification System</h3>
+            <p class="meta">Python, JavaScript, HTML, CSS | Mar 2025</p>
+            <p>
+              Implemented invisible captcha verification with a 98% successful human completion rate,
+              reducing malicious registration attempts and bot submissions.
+            </p>
+          </article>
+          <article class="project-card">
+            <h3>Shortest Route Finder Between Networks</h3>
+            <p class="meta">Python, HTML, CSS | May 2025</p>
+            <p>
+              Created a network path optimization simulator for 500+ nodes and 1,000+ links, reducing
+              average packet transmission time by 15%.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="academic-portfolio" class="section academic-section">
+      <div class="container reveal">
+        <h2 class="academic-heading">
+          Academic <span class="academic-heading-accent">Portfolio</span>
+        </h2>
+        <div class="academic-tabs" role="tablist" aria-label="Academic portfolio views">
+          <button
+            type="button"
+            class="academic-tab is-active"
+            role="tab"
+            id="tab-learnings"
+            aria-selected="true"
+            aria-controls="panel-learnings"
+          >
+            My Learnings
+          </button>
+          <button
+            type="button"
+            class="academic-tab"
+            role="tab"
+            id="tab-certifications"
+            aria-selected="false"
+            aria-controls="panel-certifications"
+          >
+            Certifications
+          </button>
+        </div>
+
+        <div
+          id="panel-learnings"
+          class="academic-panel"
+          role="tabpanel"
+          aria-labelledby="tab-learnings"
+        >
+          <div class="learnings-grid">
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-01"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 01 Self Introduction"
+            >
+              <span class="learning-day">DAY 01</span>
+              <span class="learning-card-title">Self Introduction</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-03"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 03 Pitch a Product"
+            >
+              <span class="learning-day">DAY 03</span>
+              <span class="learning-card-title">Pitch a Product</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-04"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 04 Extempore"
+            >
+              <span class="learning-day">DAY 04</span>
+              <span class="learning-card-title">Extempore</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-05"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 05 Essay Writing"
+            >
+              <span class="learning-day">DAY 05</span>
+              <span class="learning-card-title">Essay Writing</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-06"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 06 Group Discussion"
+            >
+              <span class="learning-day">DAY 06</span>
+              <span class="learning-card-title">Group Discussion</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-07"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 07 GD on Data Privacy"
+            >
+              <span class="learning-day">DAY 07</span>
+              <span class="learning-card-title">GD on Data Privacy</span>
+            </button>
+
+            <button
+              type="button"
+              class="learning-card learning-card-trigger"
+              data-learning-template="tpl-learning-08"
+              aria-haspopup="dialog"
+              aria-label="Open DAY 08 ATS Resume Writing"
+            >
+              <span class="learning-day">DAY 08</span>
+              <span class="learning-card-title">ATS Resume Writing</span>
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="panel-certifications"
+          class="academic-panel"
+          role="tabpanel"
+          aria-labelledby="tab-certifications"
+          hidden
+        >
+          <div class="certifications-grid">
+            <article class="cert-card">
+              <span class="cert-card-label">Certification</span>
+              <h3 class="cert-card-title">AWS Cloud Practitioner Essentials</h3>
+              <p class="cert-card-issuer">AWS</p>
+            </article>
+            <article class="cert-card">
+              <span class="cert-card-label">Certification</span>
+              <h3 class="cert-card-title">Google Cloud Computing Foundations</h3>
+              <p class="cert-card-issuer">NPTEL / Swayam</p>
+            </article>
+            <article class="cert-card">
+              <span class="cert-card-label">Certification</span>
+              <h3 class="cert-card-title">Google Cloud Computing Foundations</h3>
+              <p class="cert-card-issuer">Google</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container reveal">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-box">
+            <h3>Languages</h3>
+            <p>Python, Java, C++</p>
+          </div>
+          <div class="skill-box">
+            <h3>Cyber Security</h3>
+            <p>Linux, RBAC, HMAC, AES</p>
+          </div>
+          <div class="skill-box">
+            <h3>Web & Database</h3>
+            <p>HTML, CSS, MySQL, JavaScript</p>
+          </div>
+          <div class="skill-box">
+            <h3>Soft Skills</h3>
+            <p>Communication, Teamwork, Leadership, Presentation</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container dual-grid reveal">
+        <article class="card">
+          <h2>Achievements</h2>
+          <p><strong>AWS University Program</strong> (Oct 2024)</p>
+          <p>Ranked in Top 100 out of 2000+ participants.</p>
+        </article>
+        <article class="card">
+          <h2>Certifications</h2>
+          <ul class="cert-list">
+            <li>AWS Cloud Practitioner Essentials - AWS</li>
+            <li>Google Cloud Computing Foundations - NPTEL/Swayam</li>
+            <li>Google Cloud Computing Foundations - Google</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container card contact-card reveal">
+        <h2>Contact</h2>
+        <p>Let us connect and build something impactful.</p>
+        <div class="contact-links">
+          <a href="mailto:jatingariyajg@gmail.com">jatingariyajg@gmail.com</a>
+          <a href="tel:+919760058418">+91 97600 58418</a>
+          <a href="https://www.linkedin.com/in/jatin-gariya-624ab3272" target="_blank" rel="noopener">LinkedIn Profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div
+    id="learning-modal"
+    class="learning-modal"
+    hidden
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="learning-modal-title"
+  >
+    <div class="learning-modal-backdrop" data-close-learning-modal tabindex="-1" aria-hidden="true"></div>
+    <div class="learning-modal-dialog">
+      <button type="button" class="learning-modal-close" aria-label="Close dialog">&times;</button>
+      <div id="learning-modal-header" class="learning-modal-header">
+        <p id="learning-modal-day" class="learning-modal-day"></p>
+        <h3 id="learning-modal-title" class="learning-modal-topic"></h3>
+      </div>
+      <div id="learning-modal-body" class="learning-modal-scroll"></div>
+    </div>
+  </div>
+
+  <template id="tpl-learning-01">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">The Art of Self Introduction</h4>
+      <p>
+        Today&apos;s lecture focused on the art of Self Introduction — one of the most essential yet
+        underestimated professional skills.
+      </p>
+      <ul>
+        <li><strong>Effective Communication Skill:</strong> Be precise and to the point. Language must reflect clarity and be grammatically correct.</li>
+        <li><strong>Effective Presentation Skill:</strong> Tone, pace, and word choice collectively shape how the audience perceives you.</li>
+        <li><strong>Self Confidence:</strong> Positive body language — eye contact, upright posture, and a steady voice.</li>
+        <li><strong>Structural Speech:</strong> Clear opening (who you are) and purposeful closing (what you bring to the table).</li>
+        <li><strong>Positive Body Language:</strong> Maintaining eye contact, warm smile, and open gestures significantly enhance impact.</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-03">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">Legal Lens — Chrome Extension for T&amp;C Summarization</h4>
+      <p>
+        Legal Lens is a Chrome extension designed to simplify the complex language of Terms &amp; Conditions.
+        It helps users quickly understand what they are agreeing to by providing clear, concise summaries using
+        a basic self-built NLP model.
+      </p>
+      <h4 class="learning-subheading">What It Does</h4>
+      <ul>
+        <li><strong>Extracts &amp; Analyzes:</strong> Pulls and analyzes website terms and conditions automatically.</li>
+        <li><strong>Custom NLP Model:</strong> Uses a lightweight, self-built NLP model to generate short, user-friendly summaries.</li>
+        <li><strong>Risk Highlighting:</strong> Highlights important legal points like data usage, user rights, and hidden clauses.</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-04">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">Extempore Topics</h4>
+      <p>
+        Practicing spontaneous speaking on diverse technical and social topics to build confidence and mental
+        agility.
+      </p>
+      <ul class="learning-topic-list">
+        <li>Cloud Computing</li>
+        <li>Cybersecurity</li>
+        <li>Data Privacy</li>
+        <li>Work Life Balance</li>
+        <li>Digital Currency</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-05">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">The Core Professional Skill</h4>
+      <p>
+        Essay writing directly improves communication skills, especially for CSE students who need to explain
+        technical ideas clearly.
+      </p>
+      <ul>
+        <li><strong>Logical Thinking:</strong> Trains you to organize thoughts logically for exams, reports, and team meetings.</li>
+        <li><strong>Analytical Depth:</strong> Helps in analyzing problems deeply and forming well-reasoned arguments.</li>
+        <li><strong>Documentation:</strong> Builds the clarity and precision demanded by good technical documentation.</li>
+        <li><strong>Leadership:</strong> Essential for proposing ideas, leading teams, and presenting strategies in future roles.</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-06">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">GD Techniques &amp; Value Addition</h4>
+      <p>GD is not about who talks the most, it is about who adds the most value.</p>
+      <ul>
+        <li><strong>Strategic Entry:</strong> Enter early with a strong point or build on others&apos; points.</li>
+        <li><strong>Quality vs Quantity:</strong> Meaningful points beat constant talking every time.</li>
+        <li><strong>Body Language:</strong> Eye contact and staying engaged signal leadership.</li>
+        <li><strong>Respectful Disagreement:</strong> Frame disagreements professionally (e.g., &quot;I see it differently&quot;).</li>
+        <li><strong>Crisp Summary:</strong> Closing with a neutral summary shows maturity and listening ability.</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-07">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">GD Insights: Data Privacy</h4>
+      <ul>
+        <li><strong>Third Party Compromise:</strong> Most breaches happen through third parties, not the main company. Trusting one app often means trusting ten others.</li>
+        <li><strong>User Awareness:</strong> Most users agree to T&amp;C without reading, handing over sensitive permissions carelessly.</li>
+        <li><strong>Government Role:</strong> Governments often collect data themselves; laws don&apos;t always guarantee privacy.</li>
+        <li><strong>The Privacy Myth:</strong> Privacy in the modern age is becoming a myth. The question is how to survive without it.</li>
+      </ul>
+    </div>
+  </template>
+
+  <template id="tpl-learning-08">
+    <div class="learning-card-body learning-modal-only-body">
+      <h4 class="learning-subtitle">Getting Past the ATS</h4>
+      <p>How to write a resume that clears the Applicant Tracking System.</p>
+      <ul>
+        <li><strong>Format:</strong> Single column, no tables, no graphics. .docx or text-based PDF.</li>
+        <li><strong>Standard Headings:</strong> Use conventional headers (Skills, Education, etc.).</li>
+        <li><strong>Keyword Optimization:</strong> Match keywords from the job description exactly.</li>
+        <li><strong>Quantify Achievements:</strong> Use numbers (e.g., &quot;Taught 120+ students&quot;) to build credibility.</li>
+        <li><strong>Fonts &amp; Size:</strong> Calibri, Arial, or Times New Roman. Size 10.5 to 12.</li>
+        <li><strong>Golden Rule:</strong> Simple format + exact keywords + customization for every job.</li>
+      </ul>
+    </div>
+  </template>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Jatin Gariya. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
